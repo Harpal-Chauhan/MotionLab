@@ -2,6 +2,7 @@ import React, { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "motion/react";
 import AnimationCard from "../components/AnimationCard";
+import logo from "../assets/motionlab-logo.webp"
 
 const animations = [
   {
@@ -149,8 +150,15 @@ const Home = () => {
       <div className="relative z-10 mx-auto max-w-7xl">
         {/* Navbar */}
         <nav className="flex items-center justify-between border-b border-white/10 py-5 sm:py-6">
-          <Link to="/" className="text-xl font-bold tracking-tight sm:text-2xl">
-            Motion<span className="text-lime-400">Lab.</span>
+          <Link to="/" className="flex items-center gap-2">
+            <img
+              src={logo}
+              alt="MotionLab Logo"
+              className="h-12 w-20 object-contain"
+            />
+            <span className="text-xl font-bold tracking-tight sm:text-2xl">
+              Motion<span className="text-lime-400">Lab.</span>
+            </span>
           </Link>
 
           <Link

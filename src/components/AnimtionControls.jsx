@@ -117,7 +117,7 @@ const AnimationControls = ({
         onClick={onReplay}
         className="flex w-full items-center justify-center gap-2 rounded-xl bg-lime-400 px-5 py-3 text-sm font-bold text-[#0C100D] transition-all duration-300 hover:bg-lime-300 active:scale-[0.98]"
       >
-        <span className="text-lg">↻</span>
+        <span className="text-l g">↻</span>
         Replay Animation
       </button>
     </div>
